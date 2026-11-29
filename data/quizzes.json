@@ -9899,5 +9899,59 @@
       "poc",
       "regLink"
     ]
+  },
+  {
+    "id": "cc9ac88e-4d71-4fcd-b9fb-4ab0e81fc435",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "The PCI Open Quiz",
+    "description": "**NHPC** and **WhyWiz** present **The PCI Open Quiz**, hosted by the **Press Club of India**.\n\n- **Team size:** Teams of two\n- **Date and time:** 5 December 2026, 5 PM\n- **Venue:** Press Club of India, 1, Raisina Road, New Delhi\n- **Registration:** Scan the QR code on the poster\n- **RSVP:** Amlan (+91 98990 91967)",
+    "date": "2026-12-05",
+    "time": "17:00",
+    "venue": "Press Club of India, 1, Raisina Road, New Delhi",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Press Club of India",
+    "quizMasters": [],
+    "poc": {
+      "name": "Amlan",
+      "phone": "+91 98990 91967",
+      "whatsapp": "+91 98990 91967"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3AD783C8B2F3FB2C5E9F",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/16349442-f0dd-48b9-ba96-abc4f1ac0aa7.jpg",
+    "sourceCaption": null,
+    "sourceMessageId": "3AD783C8B2F3FB2C5E9F",
+    "sourceTimestamp": "2026-11-29T12:21:23.000Z",
+    "createdAt": "2026-11-29T12:38:57.348Z",
+    "updatedAt": "2026-11-29T12:38:57.348Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "city"
+    ]
   }
 ]
