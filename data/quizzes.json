@@ -10059,5 +10059,51 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "fbe7b3e7-7e73-4afd-9c30-951470396bc6",
+    "status": "flagged",
+    "confidence": 0.65,
+    "name": "General Quiz at 21st Amendment",
+    "description": "A **General Quiz** at **21st Amendment**, with trivia, tech, memes, pop culture and general knowledge.\n\n- **Date:** Wednesday, 2nd December\n- **Time:** 8:30 PM onwards\n- **Entry:** Free, walk in at the venue\n\n**Other quizzes announced in the same message:**\n- **Koramangala Social:** Saturday, 5th December, 5 PM. No registration required, just walk in.\n- **Social JP Nagar:** Sunday, 6th December, 5 PM. No registration required, just walk in. There is a **₹300 cover charge per participant**.",
+    "date": "2026-12-02",
+    "time": "20:30",
+    "venue": "21st Amendment",
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": null,
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC29AFBC8B08D8E6FAB42CB5CE4B476B",
+    "sourceGroupId": "120363417487420594@g.us",
+    "posterImage": null,
+    "sourceCaption": "Hi everyone! 🧠🍻\nWe have a full week of fun quizzes coming your way this week! ✨\n\n📍 General Quiz at 21st Amendment \n🗓️ Wednesday, 2nd December,8.30pm onwards \n📝 Free entry, you can walk in to the venue for the quiz\n\n📍 General Quiz @ Koramangala Social\n🗓️ Saturday, 5th December. 5 pm \n📝No registration required, just walk in\n\n📍 General Quiz @ Social JP Nagar\n🗓️ Sunday, 6th December. 5 pm \n📝No registration required, just walk in.There is a INR 300 cover charge per participant. \n\nBring your quiz gang and drop in for a week of trivia, tech, memes, pop culture, general knowledge, and full quiz chaos 😄",
+    "sourceMessageId": "AC29AFBC8B08D8E6FAB42CB5CE4B476B",
+    "sourceTimestamp": "2026-11-30T11:05:20.000Z",
+    "createdAt": "2026-11-30T11:07:22.165Z",
+    "updatedAt": "2026-11-30T11:07:22.165Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "entryFee",
+      "mode",
+      "city"
+    ]
   }
 ]
