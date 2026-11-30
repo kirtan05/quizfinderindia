@@ -9953,5 +9953,59 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "f4aa2756-a9c6-46fc-8f6f-8edea4859792",
+    "status": "published",
+    "confidence": 0.95,
+    "name": "Gensen Huang: A General Quiz",
+    "description": "**GENSEN HUANG** is a **general quiz** hosted by QM Yuvraj. It promises a fun evening of deductions and fundas.\n\n- **Date:** Saturday, 5th December\n- **Time:** 4:00 PM onwards\n- **Venue:** What's in a Name, Koramangala\n- **Team size:** Maximum 4 people\n- **Registration fee:** ₹150 per head (not redeemable on your bill)\n- **Prizes:** Top 2 teams\n\nFor queries, send a DM or contact **9910250885**.",
+    "date": "2026-12-05",
+    "time": "16:00",
+    "venue": "What's in a Name, Koramangala",
+    "venueMapLink": "https://maps.app.goo.gl/AJR5LDptx1iMYGr6A?g_st=ac",
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "What's in a Name?",
+    "quizMasters": [
+      "Yuvraj"
+    ],
+    "poc": {
+      "name": "Yuvraj",
+      "phone": "9910250885",
+      "whatsapp": "9910250885"
+    },
+    "regLink": "https://forms.gle/1pfzY4zj18Ssk4X79",
+    "instagramLink": null,
+    "entryFee": "₹150 per head (not redeemable on your bill)",
+    "teamSize": 4,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC86777FB6E544411B69014709D7FC8F",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/46f1c403-15af-472d-869a-30dc6acbd7a4.jpg",
+    "sourceCaption": "NVIDIA might be stuck in a sticky _situation-chip_ but that shouldn't stop you from having lots of fun. Join me (Yuvraj) this Saturday for an exhilarating evening of delicious deductions where we put the _fun_ in _funda_ at *GENSEN HUANG* ~ _a general quiz_\n\nImportant details :\n📌 *Venue : What's in a Name, Koramangala*\n⏰ *Time : 4:00 PM onwards*\n🗓️ *Date : Saturday, 5th December*\n\n💰 *Registration Fee* : ₹150 per head (not redeemable on your bill)\n👬 *Team size* : Max 4 people\n🏆 *Prizes* : Top 2 teams\n🔗 *Register at* : https://forms.gle/1pfzY4zj18Ssk4X79\n\n🗺️ *Location* : https://maps.app.goo.gl/AJR5LDptx1iMYGr6A?g_st=ac\n\nDM for any queries : 9910250885\nIt would be my pleasure to host you all so please bring anyone and everyone. Tag that friend who has more letterboxd entries than days clocked in office. Or rope in that group chat where you get all competitive about your daily krillion score. \nIf convenient do join us for the quiz. \nIf inconvenient, join all the same. See you there 🫡",
+    "sourceMessageId": "AC86777FB6E544411B69014709D7FC8F",
+    "sourceTimestamp": "2026-11-30T04:34:55.000Z",
+    "createdAt": "2026-11-30T04:37:25.936Z",
+    "updatedAt": "2026-11-30T04:37:25.936Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "venueMapLink",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "regLink",
+      "city"
+    ]
   }
 ]
