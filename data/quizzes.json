@@ -10256,5 +10256,58 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "db39a733-60f6-4e95-b6f0-6fa052fc2fde",
+    "status": "published",
+    "confidence": 0.85,
+    "name": "Quiz Ladder Quiz League by Quizzine",
+    "description": "**Quiz Ladder Quiz League** by Quizzine, conducted on **Zoom**.\n\nA progressive quizzing challenge where participants climb the Quiz Ladder through multiple levels:\n\n- Easy\n- Medium\n- Hard\n- Harder\n- Grand Finals\n\nOpen to quiz enthusiasts from **India and across the world**.\n\n**Registration Fees:**\n\n- Indian participants: ₹1200\n- International participants: USD 15\n\n**Payment:**\n\n- UPI ID: 01vinod01@oksbi\n- International participants: paypal.me/01GVinod\n\n**Contact:** Vinod, +91 72000 46607 | quizzingladder@gmail.com",
+    "date": "2027-01-03",
+    "time": null,
+    "venue": "Zoom",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to quiz enthusiasts from India and across the world"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Quizzine",
+    "quizMasters": [],
+    "poc": {
+      "name": "Vinod",
+      "phone": "+91 72000 46607",
+      "whatsapp": "+91 72000 46607"
+    },
+    "regLink": "https://docs.google.com/forms/d/e/1FAIpQLSfh_mZyarCvpcCGe4BC6R1hxS3cxpXlW9FMJuS-fvEBXVwbFA/viewform?usp=publish-editor",
+    "instagramLink": null,
+    "entryFee": "₹1200 (Indian participants), USD 15 (International participants)",
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "online",
+    "city": "Online",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC35689EAE3BAC6C1097C4356B14BD87",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": null,
+    "sourceCaption": "QUIZ LADDER QUIZ LEAGUE BY QUIZZINE. FROM 3rd January 2027.\n\nAbout the Quiz League\n\nGet ready to experience an exciting journey of knowledge, competition, and quizzing excellence with our unique Quiz League, conducted on the Zoom platform.\n\nDesigned as a progressive quizzing challenge, the league allows participants to climb the Quiz Ladder by advancing through multiple levels — Easy → Medium → Hard → Harder → Grand Finals — testing their knowledge, skills, and passion for quizzing at every stage.\n\nThe Quiz League is open to quiz enthusiasts from India and across the world.\n\nRegistration Fees:\n*Indian participants : ₹1200\n*International participants: USD 15\nPayment UPI Id for fees\n01vinod01@oksbi\n\nInternational participants can send their fees through the following Paypal Id\n\npaypal.me/01GVinod\n\nFor any Doubts,\nfeel free to contact\nVinod, +91 72000 46607.\nEmail your queries to quizzingladder@gmail.com\n\nJoin the league, challenge yourself, and take your quizzing journey to the next level.\n\nRegistration form link :\nhttps://docs.google.com/forms/d/e/1FAIpQLSfh_mZyarCvpcCGe4BC6R1hxS3cxpXlW9FMJuS-fvEBXVwbFA/viewform?usp=publish-editor",
+    "sourceMessageId": "AC35689EAE3BAC6C1097C4356B14BD87",
+    "sourceTimestamp": "2026-12-03T05:15:15.000Z",
+    "createdAt": "2026-12-06T13:40:44.646Z",
+    "updatedAt": "2026-12-06T13:40:44.646Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "regLink"
+    ]
   }
 ]
