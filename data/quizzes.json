@@ -10634,5 +10634,46 @@
       "hostingOrg",
       "city"
     ]
+  },
+  {
+    "id": "153cf7be-7194-4abe-95a3-013c9bc2e2e3",
+    "status": "flagged",
+    "confidence": 0.25,
+    "name": "Jugantar 2027",
+    "description": "**Code of Conduct** for Jugantar 2027 has been shared by DQC Official. See the linked Instagram post for the full details.",
+    "date": null,
+    "time": null,
+    "venue": null,
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": null,
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": "https://www.instagram.com/p/DgnSuPyEnSR/?knvt=MWM2eHFleWRvZWF2NQ==",
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3A198667B5ECDB1BB91F",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": null,
+    "sourceCaption": "Hello friends,\n\nThis is the Code of Conduct for Jugantar 2027.\n\nhttps://www.instagram.com/p/DgnSuPyEnSR/?knvt=MWM2eHFleWRvZWF2NQ==",
+    "sourceMessageId": "3A198667B5ECDB1BB91F",
+    "sourceTimestamp": "2026-12-06T17:11:44.000Z",
+    "createdAt": "2026-12-06T18:08:57.168Z",
+    "updatedAt": "2026-12-06T18:08:57.168Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "instagramLink"
+    ]
   }
 ]
