@@ -10802,5 +10802,66 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "59b1f9ff-0de2-45f3-a22b-3d1240034eef",
+    "status": "published",
+    "confidence": 0.95,
+    "name": "Chidvilasa: A Karnatik-Music Quiz",
+    "description": "**Chidvilasa: A Karnatik-Music Quiz** — *The Rasika Takes the Stage*\n\nKQA's Karnatik Music Quiz at the **Bangalore International Centre**, Indiranagar.\n\n- **Date:** Saturday, 12 December 2026\n- **Time:** 11:00 AM – 1:30 PM\n- **Venue:** Auditorium, Bangalore International Centre\n- **Eligibility:** Open to all\n- **Teams:** Up to 2 members\n- **Entry:** Free to attend\n- **RSVP:** Encouraged (walk-ins welcome)\n\n**Quizmasters:** Srikanth Rajkumar & Sushant Shekhar\n\n**Not a hardcore rasika?** The quiz is designed to be accessible to quizzers. Karnatik music is treated as a microcosm of the larger world, so it draws on **mythology, Indian history, etymology** and more.",
+    "date": "2026-12-12",
+    "time": "11:00",
+    "venue": "Auditorium, Bangalore International Centre, Indiranagar, Bangalore",
+    "venueMapLink": "https://share.google/y2NwmTWVjJnLODoUG",
+    "eligibility": [
+      "Open to all"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Karnataka Quiz Association (KQA) & Bangalore International Centre",
+    "quizMasters": [
+      "Srikanth Rajkumar",
+      "Sushant Shekhar"
+    ],
+    "poc": {
+      "name": "Srikanth",
+      "phone": "9972099795",
+      "whatsapp": "9972099795"
+    },
+    "regLink": "https://bangaloreinternationalcentre.org/event/chidvilasa-a-karnatik-music-quiz/",
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC651F43E241C024F18F0236312E4C47",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/9daaae2b-0b7d-475e-80d2-fe4390d26443.jpg",
+    "sourceCaption": "*KARNATIK MUSIC QUIZ ON SATURDAY AT BIC*\n\nKQA’s Karnatik Music Quiz happening this Saturday at the Bangalore International Centre in Indiranagar!\n\nRSVP at https://bangaloreinternationalcentre.org/event/chidvilasa-a-karnatik-music-quiz/ (not mandatory, walk-ins also fine but it'll be nice to know the numbers)\n\n*Time:* Saturday, 12 December 2026  at 11 am – 1:30 pm\n*Venue:* Auditorium, Bangalore International Centre\n(https://share.google/y2NwmTWVjJnLODoUG)\n\nOpen to all, in teams of up to 2\n\n*FAQ:*\nQ: I’m a quizzer but I’m not a hardcore Karnatik rasika. Will I be out of my depth?\n\nA: We’ve tried our best to keep this accessible to quizzers. First, Karnatik music is treated often as a microcosm of the larger world around it. This quiz needs knowledge of mythology, Indian history, etymology and more. Second, we consider it the highest honour to introduce the music to those outside the fray, so we’ve set this with you very much in mind.\n\nFor more queries, contact:\nSrikanth (9972099795), or\nSushant (8828284613)",
+    "sourceMessageId": "AC651F43E241C024F18F0236312E4C47",
+    "sourceTimestamp": "2026-12-07T11:08:19.000Z",
+    "createdAt": "2026-12-07T11:08:51.628Z",
+    "updatedAt": "2026-12-07T11:08:51.628Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "venueMapLink",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "regLink",
+      "city"
+    ]
   }
 ]
