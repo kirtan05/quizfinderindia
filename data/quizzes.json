@@ -10675,5 +10675,75 @@
       "description",
       "instagramLink"
     ]
+  },
+  {
+    "id": "f5c4e13c-389e-40ee-bdc4-0a96445d802b",
+    "status": "published",
+    "confidence": 0.88,
+    "name": "Kwiz Grand Prix 2027 (KGP)",
+    "description": "**IIT Kharagpur Quiz Club** presents the third edition of its Annual Quiz Fest, **Kwiz Grand Prix (KGP) 2027**, featuring six quizzes across diverse themes.\n\n**Day 1: 6th February (Saturday)**\n- **10:00 AM:** *The Spice Must Flow* (U-25/College Quiz on Sports, Internet Culture, Entertainment), QMs: Malay, Mudit, Sagar, Samyak\n- **1:30 PM:** *Major's Minors* (Open Quiz on Everything U-25), QM: Major Chandrakant Nair\n- **5:00 PM:** *Sight & Sound* (Open Audio-Visual Quiz), QMs: Ayush Sharma & Baneswar Sarker\n\n**Day 2: 7th February (Sunday)**\n- **10:00 AM:** *Bharat Ek Lodge* (Open Indian TLC (Travel, Lifestyle, Culture) Quiz), QM: Saswata Acharya\n- **1:00 PM:** *No Cigar* (Open Written Quiz on the Almost Winners Throughout History), QMs: Aditya Pal & Pranjal Jharkharia\n- **2:30 PM:** *Better Call Souls* (Open Quiz on Those Gone But Not Forgotten (Or Are?)), QM: Samanway Banerjee\n\n**Details:**\n- All quizzes are in **teams of three**\n- **Cash prizes for all the finalists**\n- Register via the link or by scanning the QR code on the poster",
+    "date": "2027-02-06",
+    "time": "10:00",
+    "venue": "IIT Kharagpur",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to all (The Spice Must Flow is U-25/College)"
+    ],
+    "eligibilityCategories": [
+      "Open",
+      "U25"
+    ],
+    "hostingOrg": "IIT Kharagpur Quiz Club",
+    "quizMasters": [
+      "Malay",
+      "Mudit",
+      "Sagar",
+      "Samyak",
+      "Major Chandrakant Nair",
+      "Ayush Sharma",
+      "Baneswar Sarker",
+      "Saswata Acharya",
+      "Aditya Pal",
+      "Pranjal Jharkharia",
+      "Samanway Banerjee"
+    ],
+    "poc": {
+      "name": "Mudit",
+      "phone": "9142556154",
+      "whatsapp": "9142556154"
+    },
+    "regLink": "https://tinyurl.com/kwizgrandprix2027",
+    "instagramLink": "https://www.instagram.com/iitkgp.qc",
+    "entryFee": null,
+    "teamSize": 3,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Kharagpur",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3AAAC36986A79F919DE5",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/28794c61-bb86-4251-a2bd-96f32ce004c5.jpg",
+    "sourceCaption": "*IIT Kharagpur Quiz Club* is proud to announce the return of its Annual Quiz Fest, *Kwiz Grand Prix (KGP*), for its third edition!\n\nThe fest will take place on *6th and 7th February 2027*, featuring six exciting quizzes across a diverse range of themes. Here's what's in store:\n\n6th February (Saturday)\n\n10 AM: *The Spice Must Flow* (U25/College) by *Malay, Mudit, Sagar, and Samyak*\n\n1:30 PM: *Major's Minors* by *Major Chandrakant Nair*\n\n5 PM: *Sight & Sound* by *Ayush Sharma* and *Baneswar Sarker*\n\n7th February (Sunday)\n\n10 AM: *Bharat Ek Lodge* by *Saswata Acharya*\n\n1 PM: *No Cigar* by *Aditya Pal* and *Pranjal Jharkharia*\n\n2:30 PM: *Better Call Souls* by *Samanway Banerjee*\n\n*Register using the link*: https://tinyurl.com/kwizgrandprix2027\n\nAll quizzes will be held in *teams of three*, with *cash prizes for all the finalists!*\n\nFeel free to reach out to us for any further queries:\n\nMudit: 9142556154\nMalay: 9721470707",
+    "sourceMessageId": "3AAAC36986A79F919DE5",
+    "sourceTimestamp": "2026-12-07T04:08:03.000Z",
+    "createdAt": "2026-12-07T04:37:49.148Z",
+    "updatedAt": "2026-12-07T04:37:49.148Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "regLink",
+      "instagramLink",
+      "city"
+    ]
   }
 ]
