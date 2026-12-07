@@ -10745,5 +10745,62 @@
       "instagramLink",
       "city"
     ]
+  },
+  {
+    "id": "055b5772-99f5-419a-8b84-8e8a363b92f1",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "Qu for Quiz at Sarjapur Social – Trivia Nights",
+    "description": "**Qu for Quiz** by Shiva's Regals is now at **Sarjapur Social** as part of **Social Trivia Nights**!\n\n- **What:** General trivia quiz, beginner friendly\n- **When:** Wednesday, 9 Dec, 8 PM onwards\n- **Where:** Sarjapur Social\n- **Entry:** Rs. 500 (includes a Rs. 300 voucher redeemable on food and drinks)\n- **Prizes:** Exciting prizes to be won!\n\nCome over after work, bring your friends, and have a blast!",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "venue": "Sarjapur Social",
+    "venueMapLink": "https://maps.app.goo.gl/4EU37kb5mQsvqR1w8",
+    "eligibility": [
+      "Open to all",
+      "Beginner friendly"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Qu for Quiz (Shiva's Regals) at Sarjapur Social",
+    "quizMasters": [],
+    "poc": {
+      "name": "Karthik",
+      "phone": "9986958366",
+      "whatsapp": "9986958366"
+    },
+    "regLink": "https://docs.google.com/forms/d/e/1FAIpQLSczitUSljdc0oiM6_EJoKOX8YefQf6RLAVzFp1z8D5MaRjycg/viewform",
+    "instagramLink": null,
+    "entryFee": "Rs. 500 (includes Rs. 300 voucher redeemable on food and drinks)",
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACF7791C6DDE95E0516BBFEF41B57800",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/390114c1-8e8a-40fd-ae7a-e86fb2e7bf2c.jpg",
+    "sourceCaption": "*Qu for Quiz* by Shiva's Regals is now at *Sarjapur Social*! Come on over after work this Wednesday, 9 Dec at 8 pm, bring your friends, and have a blast! Exciting prizes to be won! \n\n*What:* General trivia quiz, beginner friendly \n*Where:* Sarjapur Social (https://maps.app.goo.gl/4EU37kb5mQsvqR1w8)\n*When:* Wed Dec 9, 8 pm\n*Entry:* Rs. 500 (includes Rs. 300 voucher redeemable on food and drinks)\n*Register here:* https://docs.google.com/forms/d/e/1FAIpQLSczitUSljdc0oiM6_EJoKOX8YefQf6RLAVzFp1z8D5MaRjycg/viewform\n\n*Contact:* Karthik (9986958366)",
+    "sourceMessageId": "ACF7791C6DDE95E0516BBFEF41B57800",
+    "sourceTimestamp": "2026-12-07T05:05:03.000Z",
+    "createdAt": "2026-12-07T05:07:50.876Z",
+    "updatedAt": "2026-12-07T05:07:50.876Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "venueMapLink",
+      "eligibility",
+      "eligibilityCategories",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "regLink",
+      "city"
+    ]
   }
 ]
