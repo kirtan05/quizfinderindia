@@ -10968,5 +10968,60 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "f69c61a9-250e-446b-a25a-fd662050c58e",
+    "status": "published",
+    "confidence": 0.85,
+    "name": "MahaQuizzer 2026 (21st Edition)",
+    "description": "The **Karnataka Quiz Association** announces the **21st edition of MahaQuizzer**, the **national solo quizzing championship**.\n\n- **Format:** 150 questions to be answered in 90 minutes on a printed paper\n- **Participation:** Solo, open to individual entrants\n- **Entry Fee:** INR 100, to cover printing and venue charges\n- **Venue:** Kynhood Technologies, Teynampet\n- **Time:** 10:30 AM on 13th December",
+    "date": "2026-12-13",
+    "time": "10:30",
+    "venue": "Kynhood Technologies, Teynampet, Chennai",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to individual entrants"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Karnataka Quiz Association",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://www.kynhood.com/event/6b14360f14371fde96066d7c",
+    "instagramLink": null,
+    "entryFee": "INR 100",
+    "teamSize": 1,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Chennai",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACA30662F4DCA4CA084D2A724A4BE82D",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": null,
+    "sourceCaption": "The Karnataka Quiz Association is happy to announce the 21st edition of *MahaQuizzer* , the national solo championship.\n\nThe quiz will be held from *10:30 AM on 13th December* at *Kynhood Technologies* at Teynampet. We'll be charging a fee of INR 100 to cover printing and venue charges. \n\n *Register Here* : https://www.kynhood.com/event/6b14360f14371fde96066d7c\n\nAs always, MahaQuizzer will consist of 150 questions to be attempted over 90 minutes off a printed paper and is open to individual entrants.",
+    "sourceMessageId": "ACA30662F4DCA4CA084D2A724A4BE82D",
+    "sourceTimestamp": "2026-12-08T13:32:14.000Z",
+    "createdAt": "2026-12-08T13:38:46.913Z",
+    "updatedAt": "2026-12-08T13:38:46.913Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
