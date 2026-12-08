@@ -11023,5 +11023,60 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "277d621e-bc71-46f7-a0b7-11c880793af3",
+    "status": "published",
+    "confidence": 0.88,
+    "name": "Pub Quiz Wednesdays at 21st Amendment",
+    "description": "**Wednesday night quizzing is back at 21st Amendment!**\n\nCome by with your group for another fun, competitive night of quizzing.\n\n- **Theme:** General\n- **When:** Wednesday, December 9th, 8:30 PM to 10:30 PM\n- **Where:** 21st Amendment Gastropub, Indiranagar\n- **Entry:** FREE. Walk-in, no prior registration required\n- **Teams:** Up to 6 people. Solo members are also welcome\n- 🖊️ Please bring a pen along\n- 🏆 **Prizes for top 3 teams**\n\nHosted by **Four Edge Quizzing Solutions**.",
+    "date": "2026-12-09",
+    "time": "20:30",
+    "venue": "21st Amendment Gastropub, Indiranagar, Bangalore",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to all (walk-in)"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Four Edge Quizzing Solutions",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": "+91 9611957607",
+      "whatsapp": "+91 9611957607"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": 6,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC1AAE1F21383013F3ADE4EF1997DDA7",
+    "sourceGroupId": "120363417487420594@g.us",
+    "posterImage": "posters/5c980e37-0a4d-4a8f-aa94-3ad75fcb3a47.jpg",
+    "sourceCaption": "*PUB QUIZ AT 21ST AMENDMENT, Indiranagar*\n\nWednesday night quizzing is back at 21st Amendment!\n\nCome by with your group for another fun, competitive night of quizzing.\n\nTheme: General\n\n⏱️December  9th,Wednesday. 8.30 PM to 1030 PM.\n📍 21st Amendment, Indiranagar\n🎟️ Entry is FREE. Walk-in, no prior registration required\n🙋🏻‍♂️ Teams of upto 6 people. Solo members are also welcome.\n🖊️ Please get a pen along\n🏆 Prizes for top 3 teams\n\nFor queries contact: +91 9611957607",
+    "sourceMessageId": "AC1AAE1F21383013F3ADE4EF1997DDA7",
+    "sourceTimestamp": "2026-12-08T13:57:58.000Z",
+    "createdAt": "2026-12-08T14:07:42.551Z",
+    "updatedAt": "2026-12-08T14:07:42.551Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "city"
+    ]
   }
 ]
