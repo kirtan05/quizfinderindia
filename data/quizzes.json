@@ -10921,5 +10921,52 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "231b9cf2-12a4-4e06-93bc-7f365fd3132b",
+    "status": "published",
+    "confidence": 0.7,
+    "name": "Mahaquizzer & Asiasweep 2026 (KQA) – Delhi",
+    "description": "The **annual double header by KQA** is also taking place in **Delhi** this Sunday, **13th December**.\n\n- **Mahaquizzer**: solo, written quiz at **10:30 AM**\n- **Asiasweep**: teams of 2, written quiz at **3:00 PM**\n\n**Registration deadline:** 6 PM on Friday, December 11\n\nThe venue in Delhi will be confirmed shortly.\n\nThe organisers are also looking for **volunteers to proctor** both quizzes. If you are free and interested, reach out to the organisers over DM.\n\nRegister at: linktr.ee/kqaquizzes",
+    "date": "2026-12-13",
+    "time": "10:30",
+    "venue": null,
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "KQA (Karnataka Quiz Association)",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://linktr.ee/kqaquizzes",
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3AF8348FBD3AB83EE7AF",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/992dcde3-010f-4d21-9ef4-f52ca812caf0.jpg",
+    "sourceCaption": "The annual double header by KQA:\n_Mahaquizzer_ (solo, written): *10.30am*\n_Asiasweep_ (teams of 2, written): *3pm*\nare also taking place in Delhi this sunday, *13th December.*\n\nWhile the venue is being officially confirmed shortly, *we are in need of a kind volunteer(s) to proctor the 2 quizzes.*\n\nPlease reach out to us over DM if you are free and interested to proctor. We would be very grateful.",
+    "sourceMessageId": "3AF8348FBD3AB83EE7AF",
+    "sourceTimestamp": "2026-12-08T04:36:07.000Z",
+    "createdAt": "2026-12-08T04:37:21.650Z",
+    "updatedAt": "2026-12-08T04:37:21.650Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "teamSize",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
