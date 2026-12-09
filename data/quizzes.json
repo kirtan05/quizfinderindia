@@ -11192,5 +11192,49 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "0092a8fd-1bb9-42d3-b2f9-e8e7a86c4a4a",
+    "status": "flagged",
+    "confidence": 0.4,
+    "name": "4 Edge Quiz",
+    "description": "**Happening tonight!**\n\n- The quiz starts at **9 PM**, once all teams are at the venue.\n- Please arrive early to get a table for your team.\n- Valet parking is available for 4-wheelers, and parking for 2-wheelers is limited.\n- The venue does **not** take reservations for the 2nd floor during the quiz, whether directly or through Dineout, EasyDiner or Zomato.",
+    "date": "2026-12-09",
+    "time": "21:00",
+    "venue": null,
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "4 Edge Quiz",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC4CE3B22D513D935877FFDAF86AF437",
+    "sourceGroupId": "120363417487420594@g.us",
+    "posterImage": null,
+    "sourceCaption": "This is happening tonight! We will start by 9 pm once all teams are at the venue. Please get there early to get a table for you and your team! \n\nValet parking available for 4 wheelers and limited parking for 2 wheelers at the venue. \n\nPlease note that the venue doesn't take reservations directly/through dineout/ easydiner/ zomato for the 2nd floor during the quiz.",
+    "sourceMessageId": "AC4CE3B22D513D935877FFDAF86AF437",
+    "sourceTimestamp": "2026-12-09T07:00:57.000Z",
+    "createdAt": "2026-12-09T07:09:06.663Z",
+    "updatedAt": "2026-12-09T07:09:06.663Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "mode",
+      "hostingOrg"
+    ]
   }
 ]
