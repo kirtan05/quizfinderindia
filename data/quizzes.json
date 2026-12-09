@@ -11138,5 +11138,59 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "96fa1176-51bd-4853-a22d-7799422893d5",
+    "status": "published",
+    "confidence": 0.85,
+    "name": "The Hindu BusinessLine Cerebration Corporate Quiz 2026-27 – Regional Finale Chennai",
+    "description": "**The Hindu businessline Cerebration Corporate Quiz 2026-27** (23rd edition) is one of India's premier corporate quiz championships, open to corporate executives, business professionals, B-schoolers and all bright minds.\n\n- **Powered by:** Servo\n- **In association with:** BSE\n- **Academic Partner:** FORE School of Management, New Delhi\n- **Associate Partner:** IOB\n- **Venue Partner:** Ethiraj/Vaishnav College (as shown on poster)\n- **Grand prize:** up to **₹1.5 Lakh**\n- **Cities:** Chennai, Hyderabad, Kochi, Bengaluru, New Delhi, Mumbai\n\n**Format:**\n- Online preliminary round via QR code registration\n- Top 200 participants from the preliminary round qualify for the **Chennai Regional Finale**\n\n**Regional Finale – Chennai:** December 12, 2026, 09:00 am onwards.",
+    "date": "2026-12-12",
+    "time": "09:00",
+    "venue": "No. 833, E.V.R. Periyar High Road, SBI Officers Colony (Poonamallee High Road), Arumbakkam, Chennai – 600106",
+    "venueMapLink": null,
+    "eligibility": [
+      "Corporate executives, business professionals, B-schoolers and all bright minds",
+      "Top 200 from online preliminary round qualify for Chennai finale"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "The Hindu BusinessLine",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://thbl.news/CBQ26PA",
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Chennai",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACF5C79CBCDE19D4BC2A18E98DBDB296",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": "posters/aacadf07-76f4-42e5-aee5-17d8f864bb8f.jpg",
+    "sourceCaption": "🏆 Register now for The Hindu BusinessLine Cerebration Corporate Quiz 2026–27 and participate in the online preliminary round! 🧠\n\n📲 Scan the QR code on the poster to register and take the online quiz.\n\n🎯 The top 200 participants from the preliminary round will qualify for the Chennai Regional Finale, happening this Saturday!\n\n📍 Venue:\nNo. 833, E.V.R. Periyar High Road, SBI Officers Colony (Poonamallee High Road), Arumbakkam, Chennai – 600106.",
+    "sourceMessageId": "ACF5C79CBCDE19D4BC2A18E98DBDB296",
+    "sourceTimestamp": "2026-12-09T04:51:16.000Z",
+    "createdAt": "2026-12-09T05:07:26.632Z",
+    "updatedAt": "2026-12-09T05:07:26.632Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
