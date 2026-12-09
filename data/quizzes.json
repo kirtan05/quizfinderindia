@@ -11078,5 +11078,65 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "da296d7e-75f3-4206-a30b-fd9761f908af",
+    "status": "published",
+    "confidence": 0.92,
+    "name": "Arbor Brews 'n' Clues Pub Quiz #32",
+    "description": "**Arbor Brews 'n' Clues #32** is back!\n\n- **QMs:** Pranav and Lakshman\n- A written pub quiz with fun trivia and a sprinkle of tomfoolery, accessible to quizzers of all stripes\n- Tables of up to **6 people**\n- **Prizes** for the winning table, and perhaps a little something for others too\n- **Free entry!** Just bring a pen\n- Walk-in registrations are fine, or reserve a table by calling Arbor Reception at 6366302204 and specifying you're booking for the pub quiz\n- Queries: text 9902444486 (not for table reservations)\n\n**Note:** Time is 8ish PM, the quiz starts at 8:30 PM sharp.",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "venue": "Arbor Brewing Company, Magrath Road, Bangalore",
+    "venueMapLink": "https://maps.app.goo.gl/KoQpcmFGQzt7Hmuc6",
+    "eligibility": [
+      "Open to all"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "KQA",
+    "quizMasters": [
+      "Pranav",
+      "Lakshman"
+    ],
+    "poc": {
+      "name": null,
+      "phone": "9902444486",
+      "whatsapp": "9902444486"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": 6,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC776165BCBA1BABE0F5909911CD97C3",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/abff5a75-bc22-449b-bb31-76702403b056.jpg",
+    "sourceCaption": "*REMINDER: THIS IS TONIGHT*\n\n*ARBOR BREWS 'N' CLUES #32 ON WEDNESDAY DECEMBER 9* \n\nAs sure as an answer slide follows a question (right? right?), Arbor Brews 'n' Clues is back on *Wednesday, December 9*.\n\nQMs Pranav and Lakshman will be bringing a set of fun trivia with a sprinkle of tomfoolery that'll be accessible to quizzers of all stripes -- the notification copy is recycled but the questions aren't! \n\nDate: Wednesday, December 9 \nTime: 8ish PM (we'll start at 830 but not later)\nVenue: Arbor Brewing Company, Magrath Road https://maps.app.goo.gl/KoQpcmFGQzt7Hmuc6\nHost: Pranav and Lakshman \n\nA written quiz that is open to all for tables of up to 6 people. There will be prize(s) for the winning table and perhaps a little something for others too. Walk-in registrations are fine, but you could also reserve a table by calling Arbor Reception at\n6366302204 and *specifying you're booking for the pub quiz*. Free entry!\n\nAgain, FREE entry! Just bring a pen, we'll take care of the rest.\n\nText 9902444486 in case of any queries (but NOT for reserving a table - that's the number above). \n\n--\n\nFor further details, updates or any queries on this and other quizzes, DM us on Twitter and IG at @kqaquizzes. Also join our admin-only posting Quiz Announcement WhatsApp group using linktr.ee/kqaquizzes",
+    "sourceMessageId": "AC776165BCBA1BABE0F5909911CD97C3",
+    "sourceTimestamp": "2026-12-09T04:25:03.000Z",
+    "createdAt": "2026-12-09T04:37:18.628Z",
+    "updatedAt": "2026-12-09T04:37:18.628Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "venueMapLink",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "city"
+    ]
   }
 ]
