@@ -11236,5 +11236,52 @@
       "mode",
       "hostingOrg"
     ]
+  },
+  {
+    "id": "f9996cad-8045-4332-81cc-4bf5cd58fff1",
+    "status": "published",
+    "confidence": 0.8,
+    "name": "AsiaSweep 12 – Arun Veembur Memorial Quiz",
+    "description": "The **Karnataka Quiz Association** presents the **12th edition of AsiaSweep**, the Arun Veembur Memorial Quiz on all things Asian.\n\n- **Format:** Around 75 questions\n- **Team size:** Teams of 2\n\nThe quiz is held in memory of Arun Veembur, a Bangalore quizzer who passed on while working in Kunming, China to research a book on the Stilwell Road.",
+    "date": "2026-12-13",
+    "time": null,
+    "venue": "Rotticious Cafe, near Shozinganallur",
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "Karnataka Quiz Association",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://www.kynhood.com/event/6b14371714371fde96066d7f",
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Chennai",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC55E7E55513604978C1A0985BB96B5E",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": null,
+    "sourceCaption": "The Karnataka Quiz Association will conduct the 12th edition of *AsiaSweep* , the Arun Veembur Memorial Quiz on all things Asian, on 13 December, 2026 at *Rotticious Cafe, near Shozinganallur* . \n\nThe quiz is held in memory of Arun Veembur, a Bangalore quizzer who passed on while working in Kunming, China to research a book on the Stilwell Road.\n\nAsiaSweep will consist of around 75 questions, and is for *teams of 2* . \n\n *REGISTER HERE* : https://www.kynhood.com/event/6b14371714371fde96066d7f",
+    "sourceMessageId": "AC55E7E55513604978C1A0985BB96B5E",
+    "sourceTimestamp": "2026-12-09T14:03:40.000Z",
+    "createdAt": "2026-12-09T14:08:53.634Z",
+    "updatedAt": "2026-12-09T14:08:53.634Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "venue",
+      "teamSize",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
