@@ -11283,5 +11283,59 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "49b507e2-7e26-4e38-b71e-93e340eb7efc",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "Crime Scene | Trivia Game Show on all things crime",
+    "description": "**Crime Scene** is an all-things-crime trivia game show presented by **Tasty Trivia**.\n\n- Covers crime in every form: **real cases, fiction, films, TV and literature**\n- Nothing is off the table, and **no prior true crime knowledge is required**\n- **Beginner-friendly**: bring a friend or come solo\n- Teams of 1-4\n- Prize partner: **Bheja Fry**",
+    "date": "2026-12-11",
+    "time": "19:30",
+    "venue": "Sanctuary Creative Studio, HSR Layout, Bengaluru",
+    "venueMapLink": null,
+    "eligibility": [
+      "Beginner-friendly",
+      "Bring a friend or come solo"
+    ],
+    "eligibilityCategories": [],
+    "hostingOrg": "Tasty Trivia",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://offlyn.life/e/crimescene-HSR",
+    "instagramLink": "https://instagram.com/gettastytrivia",
+    "entryFee": "₹299 onwards",
+    "teamSize": 4,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACE679EB5E28ED79CEFF785890222FAA",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/d15511a2-6152-4124-a4c7-3675885c160a.jpg",
+    "sourceCaption": "*Crime Scene | Trivia Game Show on all things crime*\n\n*This Friday, 7:30-9:30 PM*\nSanctuary Creative Studio, *HSR* Layout \n\nCovers crime in every form: real cases, fiction, films, TV and literature. Nothing is off the table, and no prior true crime knowledge is required. \n\nTeams of 1-4 | Beginner-friendly | Bring a friend or come solo \n\n🔍 Get tix: https://offlyn.life/e/crimescene-HSR\n\n_For queries, please dm instagram.com/gettastytrivia_",
+    "sourceMessageId": "ACE679EB5E28ED79CEFF785890222FAA",
+    "sourceTimestamp": "2026-12-09T14:30:48.000Z",
+    "createdAt": "2026-12-09T14:38:58.056Z",
+    "updatedAt": "2026-12-09T14:38:58.056Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "instagramLink",
+      "city"
+    ]
   }
 ]
