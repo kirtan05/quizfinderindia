@@ -11568,5 +11568,48 @@
       "instagramLink",
       "city"
     ]
+  },
+  {
+    "id": "f9e6bf9f-d62f-4413-a942-c1ff551f187c",
+    "status": "flagged",
+    "confidence": 0.55,
+    "name": "The 30 This Week – Week 30",
+    "description": "**The 30 This Week – Week 30 is live** 🌍\n\nA week of global news, cut to **30 questions**, going from Helsinki to Omaha, Paris to Rangpur, Sonoma to Tamale.\n\n**A few teasers:**\n- An airport shredder for exes\n- A hill seen by billions\n- Two cameras for eyes\n- The roadie who kept everything\n- Weddings among 5,000-year-old stones\n- A billionaire's suits, made in China\n- Trivia where the rarest answer wins\n\n**Season and prize:**\n- This is Week 30 of a season that runs to Week 32\n- The leaderboard leader takes **₹10,000** (235+ out of 240)\n\n**Get every edition by email:**\n- [Register once](https://bit.ly/49I3a4B) to receive the questions every Tuesday\n- Answers, with a \"why it matters\" under each, arrive every Friday and are sent only to registered readers\n\n*Curiosity is a habit, not a talent.*",
+    "date": null,
+    "time": null,
+    "venue": null,
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": null,
+    "quizMasters": [],
+    "poc": {
+      "name": "Rajiv",
+      "phone": "9900942082",
+      "whatsapp": "9900942082"
+    },
+    "regLink": "https://lnkd.in/p/dQ2YdgAG",
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "online",
+    "city": "Online",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC0C47596BB9FCE8E4CD205416D468BD",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": null,
+    "sourceCaption": "*The 30 This Week – Week 30 is live* 🌍\n\nA week of global news, cut to 30 questions. This one goes from Helsinki to Omaha, Paris to Rangpur, Sonoma to Tamale.\n\nA few to tease you:\nAn airport shredder for exes. A hill seen by billions. Two cameras for eyes. The roadie who kept everything. Weddings among 5,000-year-old stones. A billionaire's suits, made in China. Trivia where the rarest answer wins.\n\n👉 *Play Week 30 (questions and entry form):*\nhttps://lnkd.in/p/dQ2YdgAG\n\n📩 *Get every edition in your inbox:*\nRegister once and the questions arrive every Tuesday. The answers, with a \"why it matters\" under each, arrive every Friday. They're only sent to registered readers, not posted on LinkedIn.\nhttps://bit.ly/49I3a4B\n\nWe're in Week 30 of a season that runs to Week 32. The leaderboard leader takes ₹10,000. (235+ out of 240)\n\nCuriosity is a habit, not a talent.\n\nFor more details contact Rajiv at \n9900942082",
+    "sourceMessageId": "AC0C47596BB9FCE8E4CD205416D468BD",
+    "sourceTimestamp": "2026-12-10T08:29:48.000Z",
+    "createdAt": "2026-12-10T09:07:53.816Z",
+    "updatedAt": "2026-12-10T09:07:53.816Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "mode",
+      "poc",
+      "regLink"
+    ]
   }
 ]
