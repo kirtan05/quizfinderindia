@@ -11703,5 +11703,62 @@
       "name",
       "description"
     ]
+  },
+  {
+    "id": "9f0625af-332a-4267-9e3b-b5c0bdd73f06",
+    "status": "published",
+    "confidence": 0.88,
+    "name": "Quiz Meet: KQA's Mahaquizzer & Asiasweep",
+    "description": "**Quiz Meet at SAC, IIT Delhi** featuring two written quizzes by KQA.\n\n**KQA's Mahaquizzer**\n- **Time:** 10:30 AM\n- **Format:** General written quiz\n- **Team size:** Solo\n- **Setters:** KQA\n- **Proctor:** Asmit Kumar\n\n**KQA's Asiasweep**\n- **Time:** 3:00 PM\n- **Format:** Asia-themed written quiz\n- **Team size:** Up to 2 members\n- **Setters:** KQA\n- **Proctor:** Asmit Kumar\n\n**No registration fee** and **open to everyone**.",
+    "date": "2026-12-13",
+    "time": "10:30",
+    "venue": "SAC, IIT Delhi",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to everyone"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "DQC and QC IIT Delhi",
+    "quizMasters": [
+      "Asmit Kumar"
+    ],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3A633E12541CDC6BB29B",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/e640bb82-8ae2-429e-a920-a553d2b4f248.jpg",
+    "sourceCaption": null,
+    "sourceMessageId": "3A633E12541CDC6BB29B",
+    "sourceTimestamp": "2026-12-11T05:48:03.000Z",
+    "createdAt": "2026-12-11T06:08:53.868Z",
+    "updatedAt": "2026-12-11T06:08:53.868Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "city"
+    ]
   }
 ]
