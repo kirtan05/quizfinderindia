@@ -11760,5 +11760,57 @@
       "quizMasters",
       "city"
     ]
+  },
+  {
+    "id": "7118f761-3568-40df-971d-bfa3af676dac",
+    "status": "published",
+    "confidence": 0.7,
+    "name": "Quiz O'clock: Anime Theme",
+    "description": "**Summer House presents Quiz O'clock**, an anime-themed quiz night.\n\nWhether you're a Studio Ghibli softie, a Naruto nostalgic, a One Piece loyalist or someone who knows the opening songs by heart, this one's for you!\n\n- **Theme:** Anime\n- **When:** Tuesday, 15 December, 8 PM\n- **Prize partner:** Hachette India\n- **Who can come:** Everyone, from casual watchers to full-blown otakus\n\nBring your anime-loving gang and see who's the **real main character**! 🏆",
+    "date": "2026-12-15",
+    "time": "20:00",
+    "venue": "Summer House",
+    "venueMapLink": null,
+    "eligibility": [
+      "Everyone's welcome"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Summer House",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC9C8ED68009A2A9FB0BBF65A5E3889F",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/063b2d5a-854f-4944-a6ce-3dafee55d871.jpg",
+    "sourceCaption": "Whether you're a Studio Ghibli softie, a Naruto nostalgic, a One Piece loyalist or someone who just knows the opening songs by heart - THIS ONE'S FOR YOU! 🍥🫯\n\nWe're bringing anime chaos, iconic moments and a whole lot of friendly competition to the house!!🌸\n\n\n\nBring your anime-loving gang, your casual-watch energy or your full-blown otaku obsession. Everyone's welcome!🍜\n\nBring Out Your Inner Akira at Quiz O'clock This Tuesday, 8PM!!\n\nLet's see who's the real main character!🏆",
+    "sourceMessageId": "AC9C8ED68009A2A9FB0BBF65A5E3889F",
+    "sourceTimestamp": "2026-12-11T06:25:40.000Z",
+    "createdAt": "2026-12-11T06:38:06.354Z",
+    "updatedAt": "2026-12-11T06:38:06.354Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "mode",
+      "hostingOrg",
+      "city"
+    ]
   }
 ]
