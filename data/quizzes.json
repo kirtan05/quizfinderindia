@@ -11611,5 +11611,57 @@
       "poc",
       "regLink"
     ]
+  },
+  {
+    "id": "40bca380-35c1-4965-94d7-aef4d9361f0b",
+    "status": "published",
+    "confidence": 0.88,
+    "name": "DITANS '26 BIZWARS – The Ultimate Business Quiz",
+    "description": "**VIT Business School** presents **DITANS '26 BIZWARS – The Ultimate Business Quiz!** 🏆\n\nStudents are invited to compete with teams from other colleges in **three exciting rounds**:\n\n- Brand challenges\n- Business activities\n- Competitive quiz questions\n\n**Cash Prizes:**\n- 🥇 First Prize: **₹5,000**\n- 🥈 Second Prize: **₹2,500**\n\n**Team Size:** 2–3 members\n\n**Registration Fee:** ₹300 per team\n\n**How to Register:**\n- Visit the VIT Event Hub\n- Create an account using the **External Login** option\n- Select **School Event**\n- Choose **DITANS '26 – BIZWARS** (Business Quiz)\n- Register your team by entering the required details\n- Click **Pay Now** to complete the registration\n\n*Think. Compete. Conquer.*",
+    "date": "2026-12-18",
+    "time": null,
+    "venue": "AB4, 6th Floor, VIT Chennai",
+    "venueMapLink": null,
+    "eligibility": [
+      "College students"
+    ],
+    "eligibilityCategories": [],
+    "hostingOrg": "VIT Business School",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://eventhubcc.vit.ac.in/EventHub/mainDashboard",
+    "instagramLink": null,
+    "entryFee": "₹300 per team",
+    "teamSize": 3,
+    "crossCollege": true,
+    "mode": "offline",
+    "city": "Chennai",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACE98A2C0F2C0F5717FF3AA313E5E20E",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": null,
+    "sourceCaption": "Hi everyone! 👋\n\nVIT Business School is delighted to present\n*DITANS ’26 BIZWARS – The Ultimate Business Quiz!* 🏆\n\nWe warmly invite students from your college to participate in this exciting business quiz and compete with teams from other colleges.\n\n📅 Date: 18 December 2026\n📍 Venue: AB4, 6th Floor, VIT Chennai\n👥 Team Size: 2–3 members\n💰 Registration Fee: ₹300 per team\n\n🏆 Cash Prizes:\n🥇 First Prize – ₹5,000\n🥈 Second Prize – ₹2,500\n\nHow to Register:\n\n1. Visit the VIT Event Hub:\n   https://eventhubcc.vit.ac.in/EventHub/mainDashboard\n2. Create an account using the External Login option.\n3. Select School Event.\n4. Choose *DITANS ’26 – BIZWARS* (Business Quiz).\n5. Register your team by entering the required details.\n6. Click Pay Now to complete the registration.\n\nGet ready for three exciting rounds filled with brand challenges, business activities and competitive quiz questions!\n\nThink. Compete. Conquer.\n\nWe look forward to your participation! ✨",
+    "sourceMessageId": "ACE98A2C0F2C0F5717FF3AA313E5E20E",
+    "sourceTimestamp": "2026-12-11T04:27:14.000Z",
+    "createdAt": "2026-12-11T04:37:45.574Z",
+    "updatedAt": "2026-12-11T04:37:45.574Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "venue",
+      "eligibility",
+      "teamSize",
+      "entryFee",
+      "crossCollege",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
