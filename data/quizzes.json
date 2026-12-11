@@ -11663,5 +11663,45 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "07e08457-17af-46e7-b613-e074127b405a",
+    "status": "flagged",
+    "confidence": 0.3,
+    "name": "Mahaquizzer",
+    "description": "**Mahaquizzer**: registration reminder.\n\n- Please fill in the registration form as soon as possible, so the organisers know how many printouts are required.",
+    "date": null,
+    "time": null,
+    "venue": null,
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": null,
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3AC8B9D1E971505FA4E9",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": null,
+    "sourceCaption": "Please fill the registration form asap so that we know how many printouts are required for Mahaquizzer.",
+    "sourceMessageId": "3AC8B9D1E971505FA4E9",
+    "sourceTimestamp": "2026-12-11T05:06:33.000Z",
+    "createdAt": "2026-12-11T05:08:23.655Z",
+    "updatedAt": "2026-12-11T05:08:23.655Z",
+    "extractedFields": [
+      "name",
+      "description"
+    ]
   }
 ]
