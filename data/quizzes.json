@@ -11812,5 +11812,53 @@
       "hostingOrg",
       "city"
     ]
+  },
+  {
+    "id": "e4a0782e-cf08-4477-8526-6122ec5915e3",
+    "status": "published",
+    "confidence": 0.8,
+    "name": "MahaQuizzer",
+    "description": "**MahaQuizzer**, KQA's national solo championship.\n\n- **Date:** 13th December\n- **Time:** 10:30 AM onwards\n- **Venue:** Kynhood Technologies, Teynampet\n- **Registrations close:** 11th December\n\n**Also on the same day:** **AsiaSweep**, the Arun Veembur Memorial Quiz on all things Asian\n- **Time:** 3 PM onwards\n- **Venue:** Rotticious Cafe, near Shozinganallur\n- **Register:** https://www.kynhood.com/event/6b14371714371fde96066d7f",
+    "date": "2026-12-13",
+    "time": "10:30",
+    "venue": "Kynhood Technologies, Teynampet",
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "KQA",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": null,
+      "whatsapp": null
+    },
+    "regLink": "https://www.kynhood.com/event/6b14360f14371fde96066d7c",
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": 1,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Chennai",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC274068DCA54291E894C03C8BFAA89D",
+    "sourceGroupId": "918610809414-1533791094@g.us",
+    "posterImage": null,
+    "sourceCaption": "*REMINDER: Registrations close for Mahaquizzer and Asiasweep today.* \n\n*MahaQuizzer* , KQA's national solo championship, will be held on the *13th of December* from *10:30 AM* onwards at *Kynhood Technologies* at Teynampet. \n\n *Register Here* : https://www.kynhood.com/event/6b14360f14371fde96066d7c\n\n*AsiaSweep* , the Arun Veembur Memorial Quiz on all things Asian, will be held on *13th December, from 3 PM onwards* at *Rotticious Cafe, near Shozinganallur* . \n\n *REGISTER HERE* : https://www.kynhood.com/event/6b14371714371fde96066d7f",
+    "sourceMessageId": "AC274068DCA54291E894C03C8BFAA89D",
+    "sourceTimestamp": "2026-12-11T10:00:08.000Z",
+    "createdAt": "2026-12-11T10:07:48.021Z",
+    "updatedAt": "2026-12-11T10:07:48.021Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "teamSize",
+      "mode",
+      "hostingOrg",
+      "regLink",
+      "city"
+    ]
   }
 ]
