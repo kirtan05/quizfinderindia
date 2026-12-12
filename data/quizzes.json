@@ -12080,5 +12080,55 @@
       "instagramLink",
       "city"
     ]
+  },
+  {
+    "id": "64b6393e-687a-4225-b206-175e53e62a05",
+    "status": "published",
+    "confidence": 0.8,
+    "name": "Five Years of Delhi's Amazingest Pub Quiz",
+    "description": "**Five Years of Delhi's Amazingest Pub Quiz** with **QM Adittya**\n\nCelebrate the 5th anniversary of Delhi's Amazingest Pub Quiz!\n\n- **Prizes:** Books & Booze\n- **Pre-booking:** Call 99100 21262\n- Presented in association with Hachette India and Quizcraft Global",
+    "date": "2026-12-13",
+    "time": "17:30",
+    "venue": "Depot 48",
+    "venueMapLink": null,
+    "eligibility": [],
+    "eligibilityCategories": [],
+    "hostingOrg": "Quizcraft Global",
+    "quizMasters": [
+      "Adittya"
+    ],
+    "poc": {
+      "name": null,
+      "phone": "99100 21262",
+      "whatsapp": "99100 21262"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": null,
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Delhi",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:3A47D761B71407F82645",
+    "sourceGroupId": "919910038334-1526411369@g.us",
+    "posterImage": "posters/2b6fc888-78bd-44b0-94c3-49d523ca57ef.jpg",
+    "sourceCaption": null,
+    "sourceMessageId": "3A47D761B71407F82645",
+    "sourceTimestamp": "2026-12-12T11:30:34.000Z",
+    "createdAt": "2026-12-12T12:09:03.215Z",
+    "updatedAt": "2026-12-12T12:09:03.215Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "city"
+    ]
   }
 ]
