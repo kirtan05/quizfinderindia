@@ -12024,5 +12024,61 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "d94aced2-09b4-4f5b-955d-5bd71459a495",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "Pub Quiz at JP Nagar Social ft. 4Edge Quizzing",
+    "description": "**Weekly Pub Quiz** at JP Nagar Social, featuring 4Edge Quizzing!\n\n**Theme:** General, Pop Culture, Meme\n\n- Teams of up to 6; solo participants welcome (help available to find a team)\n- **Cover:** Rs. 300 per person (redeemable). No registration required, just walk in and pay\n- Please bring a pen\n\n**Prizes:**\n- 🥇 ₹1500 off on table bill\n- 🥈 SOCIAL house wine bottle\n- 🥉 Round of Kamikaze shots\n\nHeld every Sunday, 5 PM - 7 PM.",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "venue": "JP Nagar Social, JP Nagar, Bangalore 560078",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to all"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "4Edge Quizzing",
+    "quizMasters": [],
+    "poc": {
+      "name": null,
+      "phone": "+91 9845620061",
+      "whatsapp": "+91 9845620061"
+    },
+    "regLink": null,
+    "instagramLink": "www.instagram.com/4edgequizzing",
+    "entryFee": "Rs. 300 cover per person (redeemable)",
+    "teamSize": 6,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACDCB01DDFBE0C2BEBD422D57788BEE4",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/a0c09c94-2d1e-418c-abbd-f7271eb190ba.jpg",
+    "sourceCaption": "*Pub Quiz at JP Nagara Social*\n\nSouth Bengaluru, we return to JP Nagar with our weekly quiz at Social this Sunday!\n\nCome by for a fun evening of quizzing with your group, prizes on offer for the top 3 teams.\n\nTheme: General, Pop Culture, Meme\n\n📅 Sunday, December 13th\n🕝 5 PM - 7 PM\n👥 Teams of upto 6. Solo participants also welcome, we can help you find a team if required.\n🔗 Rs. 300 cover per person. No registration required. Just walk in and pay. \n🖊️ Please get a pen along\n📍JP Nagar Social\n\nPrizes:\n🥇 ₹1500 off on table bill\n🥈 SOCIAL house wine bottle\n🥉 Round of Kamikaze shots\n\nFor queries contact :+91 9845620061 or DM www.instagram.com/4edgequizzing",
+    "sourceMessageId": "ACDCB01DDFBE0C2BEBD422D57788BEE4",
+    "sourceTimestamp": "2026-12-12T09:23:34.000Z",
+    "createdAt": "2026-12-12T09:39:05.950Z",
+    "updatedAt": "2026-12-12T09:39:05.950Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "instagramLink",
+      "city"
+    ]
   }
 ]
