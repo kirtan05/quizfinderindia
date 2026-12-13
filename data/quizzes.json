@@ -12229,5 +12229,62 @@
       "time",
       "mode"
     ]
+  },
+  {
+    "id": "956fca32-c87e-4a1a-9d60-f501c789ddb7",
+    "status": "published",
+    "confidence": 0.93,
+    "name": "221B Baker Street – General Quiz (SJCC Quiz Club x Dhwani 2026)",
+    "description": "**SJCC Quiz Club x Dhwani 2026** presents **221B Baker Street!** 🕵️‍♂️\n\nAcross the Multiverse of Mysteries, every world has a puzzle, but only one has a door marked 221B. Your case awaits. Can you solve it?\n\n**Mission Intel**\n- **Type of Quiz:** General\n- **Team Size:** Teams of two\n- **Cash Prize:** ₹3,500\n- **Registration Fee:** ₹400\n\n**Read Before Entering**\n- Contingent Team Limit: 1 per college\n- Non-Contingent Teams: No limit\n- Open to UG and PG students",
+    "date": "2026-12-17",
+    "time": "10:00",
+    "venue": "Room 014, St. Joseph's College of Commerce (Autonomous), 163 Brigade Road, Bengaluru, Karnataka - 560 025",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to UG and PG students"
+    ],
+    "eligibilityCategories": [
+      "UG",
+      "PG"
+    ],
+    "hostingOrg": "SJCC Quiz Club",
+    "quizMasters": [],
+    "poc": {
+      "name": "Purvi Sadanand",
+      "phone": "8867416734",
+      "whatsapp": "8867416734"
+    },
+    "regLink": "sjccdhwani.com",
+    "instagramLink": null,
+    "entryFee": "₹400",
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACF086EE35BE2DB9D3DFF63EFF696189",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/ef9d5e92-bc9d-46c5-ac3c-399152c0af66.jpg",
+    "sourceCaption": "*SJCC Quiz Club x Dhwani 2026:*\n_*221B BAKER STREET!🕵‍♂️⚡️*_\n\nAcross the Multiverse of Mysteries, every world has a puzzle, but only one has a door marked 221B. \n\nYour case awaits. \nCan you solve it?🔎\n\n_The Key to Saving The World_🗝\n*Register Here:* _*sjccdhwani.com*_\n\n_*Mission Intel*_ 🚨📡\n💡Type of Quiz: *General*\n👥 Teams of Two\n\n📅 Date: *17th December, 2026* \n⏰ Time: *10:00 AM* onwards\n📍 Venue: *Room 014*, SJCC, Brigade Road \n\nRegistration Fee: Rs. 400/- \n💰Cash Prize: Rs. 3500/-\n\n*Read Before Entering*  🎫\n- Contingent Team Limit: 1 per College \n- Non-Contingent Teams: No limit\n- Open to UG and PG students\n\n*The TVA 🛡️🕰️*\nPurvi: 88674 16734\nAnvi: 78775 86650\nKeerthana: 96637 50389",
+    "sourceMessageId": "ACF086EE35BE2DB9D3DFF63EFF696189",
+    "sourceTimestamp": "2026-12-13T16:00:58.000Z",
+    "createdAt": "2026-12-13T16:08:37.775Z",
+    "updatedAt": "2026-12-13T16:08:37.775Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "regLink",
+      "city"
+    ]
   }
 ]
