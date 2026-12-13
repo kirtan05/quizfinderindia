@@ -12130,5 +12130,62 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "49453df9-3495-4b7f-a4ee-96f347b1b8e4",
+    "status": "published",
+    "confidence": 0.8,
+    "name": "Cognito Business Quiz (19th Edition)",
+    "description": "**Cognito** is a fast-paced intellectual competition that goes beyond conventional academic testing! From business history to pop culture, participants must draw on their awareness, curiosity, and ability to recognise the business stories shaping the world around them.\n\n- **Quizmaster:** Berty Ashley\n- **Dates:** 15, 16 & 17 December 2026\n- **Registration fee:** ₹1,500 (inclusive of GST)\n- **Cash pool:** ₹50,000\n- **Team size:** Teams of 2\n- **Eligibility:** UG students only\n- **Last date to register:** 12th December\n\nOrganized by Cognito, the 19th edition, with the Department of Professional Studies, CHRIST (Deemed to be University). Check the brochure for more details.",
+    "date": "2026-12-15",
+    "time": null,
+    "venue": "CHRIST (Deemed to be University)",
+    "venueMapLink": null,
+    "eligibility": [
+      "UG students only"
+    ],
+    "eligibilityCategories": [
+      "UG"
+    ],
+    "hostingOrg": "Cognito, Department of Professional Studies, CHRIST (Deemed to be University)",
+    "quizMasters": [
+      "Berty Ashley"
+    ],
+    "poc": {
+      "name": "Miron",
+      "phone": "+91 9833048722",
+      "whatsapp": "+91 9833048722"
+    },
+    "regLink": "https://docs.google.com/forms/d/e/1FAIpQLScdrJHC2m3-GRZ4mqBJjEbPL1-E8HSMN19ZREwnKSVFGCMjZw/viewform",
+    "instagramLink": null,
+    "entryFee": "₹1,500 (inclusive of GST)",
+    "teamSize": 2,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC8C31CE572205B80A04AFDAEE3BCFA7",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/2a84688c-8b4a-45c5-907b-8501fb2a90ef.jpg",
+    "sourceCaption": "Cognito is a fast-paced intellectual competition that goes beyond conventional academic testing! From business history to pop culture, participants must draw on their awareness, curiosity, and ability to recognise the business stories shaping the world around them.\n\nCognito Business Quiz\n\n📆 15, 16 & 17th Dec\n\nRegistration fee: ₹1500\n\nTeams of 2 (Open to UG students only)\n\nCheck out the brochure for more details!\n\nRegistration link: https://docs.google.com/forms/d/e/1FAIpQLScdrJHC2m3-GRZ4mqBJjEbPL1-E8HSMN19ZREwnKSVFGCMjZw/viewform\n\nReach out to Miron +91 9833048722 for any queries!",
+    "sourceMessageId": "AC8C31CE572205B80A04AFDAEE3BCFA7",
+    "sourceTimestamp": "2026-12-13T05:59:52.000Z",
+    "createdAt": "2026-12-13T06:08:09.017Z",
+    "updatedAt": "2026-12-13T06:08:09.017Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "regLink"
+    ]
   }
 ]
