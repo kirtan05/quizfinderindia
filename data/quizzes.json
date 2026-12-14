@@ -12286,5 +12286,59 @@
       "regLink",
       "city"
     ]
+  },
+  {
+    "id": "6cb4a1b8-3a16-488d-a1be-e89bbf4e591c",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "Quiz Katte - Monthly Meet Up (Harry Potter)",
+    "description": "**Quiz Katte** is the KQA's monthly meet-up series for those curious about quizzing, in a casual, non-competitive atmosphere.\n\n- **Format:** BYOQ (*Bring Your Own Questions*) on the month's theme (not mandatory)\n- **Theme:** **Harry Potter**\n- Good conversation, feedback on your questions, tips on cracking answers, and a chinwag on quizzing or any other topic, all over some good coffee\n- Totally informal event, **open to all**\n- **No entry fee**, no teams, just turn up\n- **Venue Partner:** The Bookworm",
+    "date": "2026-12-19",
+    "time": "17:00",
+    "venue": "Bookworm Bookstore, Church Street, Bengaluru",
+    "venueMapLink": null,
+    "eligibility": [
+      "Open to all"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "KQA (Karnataka Quiz Association)",
+    "quizMasters": [],
+    "poc": {
+      "name": "Gautham Shenoy",
+      "phone": "9845176773",
+      "whatsapp": "9845176773"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": null,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:AC915D7F3012E9783145D2A43E3C8068",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/f11a71d6-9d36-43ed-8522-5ee27b16eba5.jpg",
+    "sourceCaption": "*QUIZ KATTE - MONTHLY MEET UP ON DECEMBER 19*\n\n*Quiz Katte* – the KQA's monthly meet-up series for ~quizzers~ those curious about quizzing, and who'd like to experience it in a casual, non-competitive atmosphere is back for another edition!\n\nThe meetings will be a BYOQ format i.e., *Bring Your Own Questions* on the month’s theme (not a mandatory requirement).\n\n*When:* Saturday, 19th December, 5 pm\n\n*Where:* Bookworm Bookstore, Church Street, Bengaluru. \n\n*Theme:* Harry Potter ~this is what we get after literally nobody turned up for indian comics last month~\n\nCome for good conversation, feedback on your questions, tips on cracking answers, and chinwag on quizzing or any other topic in general, all over some good coffee.\n\nOpen to absolutely all with no entry fee or teams or any of that. Just turn up.  \n\nFor any queries, contact Gautham Shenoy at 9845176773",
+    "sourceMessageId": "AC915D7F3012E9783145D2A43E3C8068",
+    "sourceTimestamp": "2026-12-14T01:38:37.000Z",
+    "createdAt": "2026-12-14T01:38:51.971Z",
+    "updatedAt": "2026-12-14T01:38:51.971Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "eligibility",
+      "eligibilityCategories",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "poc",
+      "city"
+    ]
   }
 ]
