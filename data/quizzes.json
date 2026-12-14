@@ -12340,5 +12340,65 @@
       "poc",
       "city"
     ]
+  },
+  {
+    "id": "47662497-7337-4d8e-b9e4-d50b11201f90",
+    "status": "published",
+    "confidence": 0.9,
+    "name": "Cluesday Edition 569",
+    "description": "**Cluesday** is a pub quiz at Watson's Indiranagar, **Edition 569**, hosted by **Yogesh Tolani** and **Nedal** (or Nedal and YoTovic).\n\nThe quizmasters promise: *a heart-to-heart, a diamond in the rough, a club worth joining, and spades of fun*, plus a round of meta humour that's bound to be a hit or a bust.\n\n**What is Cluesday?**\n- Correct answers are appreciated, but PJs and bad puns earn bigger applause\n- Heckling the QM is a competitive sport, but not of the WWE kind\n- Answering bonus questions gets you house special shots\n- If you shout loudly enough, the QM gives clues\n- Anyone can host, provided you've attended for three straight weeks\n\n**Details**\n- Doors open 8:30 PM to 11:00 PM; the quiz starts at **9:00 PM sharp**\n- Written quiz; answer sheets and pencils are provided\n- Up to 4 people per team/table\n- **Prize:** the winning table gets a Watson's voucher worth **Rs. 5000**, usable on the NEXT VISIT\n- No prior registration needed",
+    "date": "2026-12-15",
+    "time": "20:30",
+    "venue": "Watson's, Indiranagar 100 ft. Road, Bangalore",
+    "venueMapLink": "https://maps.app.goo.gl/qMVZXkvA7v5SstpS7",
+    "eligibility": [
+      "Open to all"
+    ],
+    "eligibilityCategories": [
+      "Open"
+    ],
+    "hostingOrg": "Cluesday",
+    "quizMasters": [
+      "Yogesh Tolani",
+      "Nedal"
+    ],
+    "poc": {
+      "name": null,
+      "phone": "+91 88617 52004",
+      "whatsapp": "+91 88617 52004"
+    },
+    "regLink": null,
+    "instagramLink": null,
+    "entryFee": "Free",
+    "teamSize": 4,
+    "crossCollege": null,
+    "mode": "offline",
+    "city": "Bangalore",
+    "source": "whatsapp",
+    "sourceId": "whatsapp:ACF38A6C71A3D1A36F2E13B0C768D6A8",
+    "sourceGroupId": "919902444486-1522038543@g.us",
+    "posterImage": "posters/6529ffb0-b648-43ac-91c7-b98d1d935134.jpg",
+    "sourceCaption": "📢📢 📢📢 If it's Tuesday, it must be... Cluesday!\n\nJoin us AT 8.30 PM this TUESDAY at Watson's Indiranagar for Edition 569, hosted by *Yogesh Tolani* and *Nedal* (or Nedal and YoTovic), and this is what they'd like to tell you about the quiz: A heart-to-heart, a diamond in the rough, a club worth joining, and spades of fun. Also a round of some meta humour bound to be a hit or a bust.\n\nIf you're a first-timer...\n\nWhat is Cluesday? It's a pub quiz where...\n\n⭐ Correct answers are appreciated, but PJs and bad puns earn bigger applause\n\n⭐ Heckling the QM is a competitive sport — but not of the WWE kind\n\n⭐ Answering bonus questions gets you house special shots \n\n⭐ If you shout loudly enough, the QM gives clues (it's called Cluesday for a reason, duh!)\n\n⭐ And most importantly, anyone can host, provided you've attended for three straight weeks.\n\nHere are the deets:\n\n⏱️ December 15, Tuesday. 8:30 PM to 11:00PM (The quiz starts at 9.00 PM sharp)\n\n📍 Watson’s, Indiranagar 100 ft. Road\nhttps://maps.app.goo.gl/qMVZXkvA7v5SstpS7\n\n🎟️ No entry fee. No prior registration\n\n🙋🏻‍♂️ Up to 4 people to a team/table. \n\n🖊️ It's a written quiz, but no need to carry writing implements. Answer sheets and pencils will be given.\n\n🍻 If you win, your table gets one Watson’s voucher worth Rs. 5000, that can be used on your NEXT VISIT.\n\nFor queries contact: +91 88617 52004",
+    "sourceMessageId": "ACF38A6C71A3D1A36F2E13B0C768D6A8",
+    "sourceTimestamp": "2026-12-14T07:07:25.000Z",
+    "createdAt": "2026-12-14T07:37:49.930Z",
+    "updatedAt": "2026-12-14T07:37:49.930Z",
+    "extractedFields": [
+      "name",
+      "description",
+      "date",
+      "time",
+      "venue",
+      "venueMapLink",
+      "eligibility",
+      "eligibilityCategories",
+      "teamSize",
+      "entryFee",
+      "mode",
+      "hostingOrg",
+      "quizMasters",
+      "poc",
+      "city"
+    ]
   }
 ]
